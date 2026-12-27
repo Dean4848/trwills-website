@@ -1,0 +1,8 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx) %}
+{{ m.head(s, idx) }}
+<ul class="trust">
+  {% for it in s.items %}<li>{{ m.icon(it.icon) }}{{ it.text }}</li>
+  {% endfor %}
+</ul>
+{% endcall %}

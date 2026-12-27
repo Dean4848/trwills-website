@@ -1,0 +1,100 @@
+{
+  "title": "Solutions | TRWILLS Technology",
+  "description": "Tapay Liberia solutions: POS card acceptance, Tapay cards and card services, mobile money collections, bill and school-fee payments, and merchant financial statements.",
+  "hero": {
+    "style": "page",
+    "eyebrow": "Solutions",
+    "title": "One platform for every way your customers pay",
+    "highlight": "",
+    "text": "Tapay Liberia connects a smart POS app, Tapay cards, partner bank cards, fintech cards, mobile money, bill payments and merchant financial statements in one platform.",
+    "buttons": [],
+    "show_illustration": false,
+    "image": ""
+  },
+  "sections": [
+    {
+      "type": "details",
+      "show": true,
+      "background": "white",
+      "align": "left",
+      "eyebrow": "",
+      "title": "",
+      "lead": "",
+      "items": [
+        {
+          "id": "pos",
+          "eyebrow": "In-store payments",
+          "title": "POS acceptance",
+          "tagline": "",
+          "text": "An Android POS where customers tap their card, the payment is confirmed and the terminal prints the receipt.",
+          "badges": [],
+          "points": ["Contactless NFC card payments", "Checkout with several sale values, summed and itemised on the receipt", "Built-in receipt printing", "Cards, mobile money and bill payments on the same terminal"],
+          "button_label": "Ask about terminals",
+          "button_link": "/contact.html",
+          "icon": "pos",
+          "colour": "navy",
+          "image": ""
+        },
+        {
+          "id": "cards",
+          "eyebrow": "Cards",
+          "title": "Cards & card services",
+          "tagline": "",
+          "text": "Tapay terminals accept Tapay cards, partner bank cards and fintech cards, so customers can pay with the card they already have.",
+          "badges": [],
+          "points": ["Tapay cards, partner bank cards and fintech cards accepted on every Tapay terminal", "Contactless NFC payments", "Tapay card services, including blocking a lost or stolen card", "Banks and fintechs can bring their card programmes to our POS network"],
+          "button_label": "Card programmes for partners",
+          "button_link": "/partners.html",
+          "icon": "card",
+          "colour": "teal",
+          "image": ""
+        },
+        {
+          "id": "mobile-money",
+          "eyebrow": "Mobile money",
+          "title": "Mobile money collections",
+          "tagline": "",
+          "text": "Collect Payment lets the merchant request money from a customer's mobile money wallet at the terminal. The customer approves on their phone and the terminal confirms.",
+          "badges": [
+            { "text": "MTN Mobile Money", "status": "live" },
+            { "text": "Orange Money: coming soon", "status": "soon" }
+          ],
+          "points": ["Payment request sent straight from the POS", "Funds settle to the merchant in batches, minus commission", "Every collection recorded in the merchant financial statement"],
+          "button_label": "Start collecting",
+          "button_link": "/contact.html",
+          "icon": "phone",
+          "colour": "navy",
+          "image": ""
+        },
+        {
+          "id": "bills",
+          "eyebrow": "Bills & fees",
+          "title": "Bill and school-fee payments",
+          "tagline": "",
+          "text": "Turn any Tapay terminal into a bill-payment point, and let schools take fees without cash handling.",
+          "badges": [],
+          "points": ["LEC electricity payments", "Airtime top-ups", "School-fee payments by QR code"],
+          "button_label": "Talk to us about bills",
+          "button_link": "/contact.html",
+          "icon": "qr",
+          "colour": "teal",
+          "image": ""
+        },
+        {
+          "id": "financial-statement",
+          "eyebrow": "Business tools",
+          "title": "Merchant financial statement",
+          "tagline": "",
+          "text": "Merchants get every sale and financial record on the POS, so tracking business performance is easy.",
+          "badges": [],
+          "points": ["Transactions across cards, mobile money and bills", "Settlement history with commission shown", "Accounting: compare payments across sales periods for effective bookkeeping"],
+          "button_label": "For merchants",
+          "button_link": "/merchants.html",
+          "icon": "dash",
+          "colour": "navy",
+          "image": ""
+        }
+      ]
+    }
+  ]
+}

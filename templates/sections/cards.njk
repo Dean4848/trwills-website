@@ -1,0 +1,13 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx) %}
+{{ m.head(s, idx) }}
+<div class="cards">
+  {% for it in s.items %}
+  {% if it.link %}<a class="card" href="{{ it.link }}"{% if it.id %} id="{{ it.id }}"{% endif %}>{% else %}<article class="card"{% if it.id %} id="{{ it.id }}"{% endif %}>{% endif %}
+    {% if it.icon %}<span class="card-icon">{{ m.icon(it.icon) }}</span>{% endif %}
+    <h3>{{ it.title }}</h3>
+    {% if it.text %}<p>{{ it.text | mdi }}</p>{% endif %}
+  {% if it.link %}<span class="card-arrow" aria-hidden="true">{{ m.icon("arrow") }}</span></a>{% else %}</article>{% endif %}
+  {% endfor %}
+</div>
+{% endcall %}

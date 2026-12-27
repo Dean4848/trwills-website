@@ -1,0 +1,32 @@
+{% macro icon(name, cls="icon") -%}
+<svg class="{{ cls }}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-{{ name }}"/></svg>
+{%- endmacro %}
+
+{% macro button(label, link, style="teal") -%}
+{% if label and link -%}
+{% set cls = {"teal": "btn-teal", "outline": "btn-outline-light", "white": "btn-white", "navy": "btn-navy", "outline-dark": "btn-outline"} %}
+<a class="btn {{ cls[style] or 'btn-teal' }}" href="{{ link }}">{{ label }}</a>
+{%- endif %}
+{%- endmacro %}
+
+{% macro section(s, idx, label="Section") -%}
+<section class="section{% if s.background == 'grey' %} section-grey{% elif s.background == 'navy' %} section-navy{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}{% if s.title %} aria-labelledby="s{{ idx }}-title"{% else %} aria-label="{{ label }}"{% endif %}>
+  <div class="container">
+{{ caller() }}
+  </div>
+</section>
+{%- endmacro %}
+
+{% macro head(s, idx) -%}
+{% if s.eyebrow or s.title or s.lead %}
+<div class="section-head{% if s.align == 'center' %} center{% endif %}">
+  {% if s.eyebrow %}<p class="eyebrow{% if s.background == 'navy' %} eyebrow-light{% endif %}">{{ s.eyebrow }}</p>{% endif %}
+  {% if s.title %}<h2 id="s{{ idx }}-title">{{ s.title }}</h2>{% endif %}
+  {% if s.lead %}<p class="lead">{{ s.lead | mdi }}</p>{% endif %}
+</div>
+{% endif %}
+{%- endmacro %}
+
+{% macro badges(list) -%}
+{% if list and list.length %}<p>{% for b in list %}<span class="status{% if b.status == 'soon' %} soon{% endif %}">{{ b.text }}</span>{% endfor %}</p>{% endif %}
+{%- endmacro %}

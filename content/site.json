@@ -1,0 +1,66 @@
+{
+  "site_name": "TRWILLS Technology",
+  "logo": "/assets/trwills-logo-640.webp",
+  "logo_reverse": "/assets/trwills-logo-reverse-640.png",
+  "share_image": "/assets/trwills-logo.png",
+  "contact": {
+    "email": "contact@example.com",
+    "phone": "+231 (0) 000 000 000",
+    "address": "GSA Road Junction, Monrovia, Liberia"
+  },
+  "nav": {
+    "links": [
+      { "label": "Solutions", "link": "/solutions.html" },
+      { "label": "For merchants", "link": "/merchants.html" },
+      { "label": "Partners & banks", "link": "/partners.html" },
+      { "label": "About", "link": "/about.html" }
+    ],
+    "button": { "label": "Contact us", "link": "/contact.html" }
+  },
+  "cta": {
+    "show": true,
+    "eyebrow": "Let's talk",
+    "title": "Ready to accept every payment in Liberia?",
+    "text": "Tell us about your business, school, bank or network. We will show you how Tapay fits.",
+    "buttons": [
+      { "label": "Contact us", "link": "/contact.html", "style": "teal" },
+      { "label": "See all solutions", "link": "/solutions.html", "style": "outline" }
+    ]
+  },
+  "footer": {
+    "tagline": "TRWILLS Technology is the company bringing every payment to merchants through one POS.",
+    "columns": [
+      {
+        "title": "Solutions",
+        "links": [
+          { "label": "POS acceptance", "link": "/solutions.html#pos" },
+          { "label": "Cards & card services", "link": "/solutions.html#cards" },
+          { "label": "Mobile money collections", "link": "/solutions.html#mobile-money" },
+          { "label": "Bills & school fees", "link": "/solutions.html#bills" },
+          { "label": "Financial statement", "link": "/solutions.html#financial-statement" }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "About us", "link": "/about.html" },
+          { "label": "For merchants", "link": "/merchants.html" },
+          { "label": "Partners & banks", "link": "/partners.html" },
+          { "label": "Contact", "link": "/contact.html" }
+        ]
+      },
+      {
+        "title": "Policies",
+        "links": [
+          { "label": "Privacy notice", "link": "/privacy.html" },
+          { "label": "Terms of use", "link": "/terms.html" },
+          { "label": "Cookie policy", "link": "/cookies.html" }
+        ]
+      }
+    ],
+    "contact_title": "Get in touch",
+    "copyright": "TRWILLS Technology. All rights reserved.",
+    "legal_note": "Company registration and licence details to be added.",
+    "legal_note_placeholder": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "About | TRWILLS Technology",
+  "description": "TRWILLS Technology is the company behind Tapay Liberia, a payments platform for cards, mobile money and bill payments.",
+  "hero": {
+    "style": "page",
+    "eyebrow": "About us",
+    "title": "We build the payments platform behind Tapay Liberia",
+    "highlight": "",
+    "text": "TRWILLS Technology designs and runs Tapay: the terminals, apps and backend that let Liberian businesses accept cards, mobile money and bill payments.",
+    "buttons": [],
+    "show_illustration": false,
+    "image": ""
+  },
+  "sections": [
+    {
+      "type": "text",
+      "show": true,
+      "background": "white",
+      "eyebrow": "Our mission",
+      "title": "Make digital payments simple for every business",
+      "body": "Many payments in Liberia still happen in cash or across different wallets. One shop can have many QR codes, which makes paying harder for everyday customers.\n\nTRWILLS Technology is building one platform that holds every payment channel on one device. A business needs only one device, with every integrated payment channel on it, from banks and fintechs to mobile money wallets.\n\nWe are not building another wallet. We are designing a change in behaviour that will drive Liberia's digital financial revolution.\n\n**Our mission is to be present at every checkout counter, giving fintechs, banks and mobile money operators the time to build while we distribute their channels to their customers.**\n"
+    },
+    {
+      "type": "tiles",
+      "show": true,
+      "background": "grey",
+      "align": "left",
+      "eyebrow": "What we stand for",
+      "title": "How we work",
+      "lead": "",
+      "columns": "3",
+      "items": [
+        { "icon": "shield", "title": "Secure by design", "text": "Card blocking, controlled access and careful handling of every payment." },
+        { "icon": "pin", "title": "Built for Liberia", "text": "Products shaped around how people here pay: cards, wallets, bills and school fees." },
+        { "icon": "chart", "title": "Clear and fair", "text": "Merchants see every sale, settlement and commission, with nothing hidden." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx) %}
+{{ m.head(s, idx) }}
+<ul class="logo-row">
+  {% for it in s.items %}
+  <li class="logo-tile">
+    {% if it.link %}<a href="{{ it.link }}" rel="noopener">{% endif %}<img src="{{ it.image }}" alt="{{ it.name }}" loading="lazy" />{% if it.link %}</a>{% endif %}
+    <span>{{ it.name }}</span>
+  </li>
+  {% endfor %}
+</ul>
+{% endcall %}

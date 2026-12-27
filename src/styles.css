@@ -321,3 +321,16 @@ a.card:hover .card-arrow { background: var(--teal); border-color: var(--teal); }
 }
 
 .promo-tagline { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 800; color: var(--teal-dark); margin-bottom: .6em; }
+
+/* Content-driven layout helpers */
+.tiles.tiles-3 { grid-template-columns: repeat(3, 1fr); }
+.rich-lead p { font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--grey-600); max-width: 62ch; }
+.section-navy .rich-lead p { color: rgba(255, 255, 255, .8); }
+.hero-image { width: 100%; height: auto; border-radius: 12px 12px 0 0; display: block; }
+.detail-art.has-image { padding: 0; }
+.detail-art.has-image::after { display: none; }
+.detail-art.has-image img { width: 100%; height: 100%; object-fit: cover; }
+.page-hero .hl { color: var(--teal); }
+.prose table { min-width: 480px; }
+@media (max-width: 860px) { .tiles.tiles-3 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .tiles.tiles-3 { grid-template-columns: 1fr; } }

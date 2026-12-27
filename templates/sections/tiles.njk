@@ -1,0 +1,8 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx) %}
+{{ m.head(s, idx) }}
+<ul class="tiles{% if s.columns == '3' %} tiles-3{% endif %}">
+  {% for it in s.items %}<li class="tile">{{ m.icon(it.icon) }}<h3>{{ it.title }}</h3>{% if it.text %}<p>{{ it.text | mdi }}</p>{% endif %}</li>
+  {% endfor %}
+</ul>
+{% endcall %}

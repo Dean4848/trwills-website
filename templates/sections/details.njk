@@ -1,0 +1,19 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx, "Details") %}
+{{ m.head(s, idx) }}
+{% for it in s.items %}
+{% set hid = (it.id or ("d" ~ idx ~ "-" ~ loop.index)) ~ "-title" %}
+<article class="detail{% if loop.index0 % 2 == 1 %} reverse{% endif %}"{% if it.id %} id="{{ it.id }}"{% endif %} aria-labelledby="{{ hid }}">
+  <div>
+    {% if it.eyebrow %}<p class="eyebrow">{{ it.eyebrow }}</p>{% endif %}
+    <h2 id="{{ hid }}">{{ it.title }}</h2>
+    {% if it.tagline %}<p class="promo-tagline">{{ it.tagline | mdi }}</p>{% endif %}
+    {% if it.text %}<p class="lead">{{ it.text | mdi }}</p>{% endif %}
+    {{ m.badges(it.badges) }}
+    {% if it.points and it.points.length %}<ul class="checklist">{% for pt in it.points %}<li>{{ pt | mdi }}</li>{% endfor %}</ul>{% endif %}
+    {{ m.button(it.button_label, it.button_link, "navy") }}
+  </div>
+  <div class="detail-art{% if it.colour == 'teal' %} teal{% endif %}{% if it.image %} has-image{% endif %}" aria-hidden="true">{% if it.image %}<img src="{{ it.image }}" alt="" loading="lazy" />{% else %}{{ m.icon(it.icon or "pos") }}{% endif %}</div>
+</article>
+{% endfor %}
+{% endcall %}

@@ -1,0 +1,89 @@
+{
+  "title": "For merchants | TRWILLS Technology",
+  "description": "Accept Tapay cards and mobile money on one smart POS terminal, sell bills and airtime, and see every sale and settlement in your merchant financial statement.",
+  "hero": {
+    "style": "page",
+    "eyebrow": "For merchants",
+    "title": "Get paid by card and mobile money, on one terminal",
+    "highlight": "",
+    "text": "Whether you run one shop or many, Tapay gives you a smart POS, clear settlements and a financial statement for your whole business.",
+    "buttons": [
+      { "label": "Become a Tapay merchant", "link": "/contact.html", "style": "teal" },
+      { "label": "See the solutions", "link": "/solutions.html", "style": "outline" }
+    ],
+    "show_illustration": false,
+    "image": ""
+  },
+  "sections": [
+    {
+      "type": "tiles",
+      "show": true,
+      "background": "white",
+      "align": "center",
+      "eyebrow": "",
+      "title": "What you get",
+      "lead": "",
+      "columns": "4",
+      "items": [
+        { "icon": "nfc", "title": "Tap-to-pay cards", "text": "Customers pay with a contactless Tapay card in seconds." },
+        { "icon": "phone", "title": "Mobile money", "text": "Request a wallet payment from the terminal and see it confirmed." },
+        { "icon": "receipt", "title": "Itemised receipts", "text": "Ring up several sale values at once; the receipt lists each one." },
+        { "icon": "dash", "title": "Merchant financial statement", "text": "Every sale and financial record on your POS, for easy bookkeeping." }
+      ]
+    },
+    {
+      "type": "steps",
+      "show": true,
+      "background": "grey",
+      "align": "left",
+      "eyebrow": "How it works",
+      "title": "From sign-up to your first sale",
+      "lead": "",
+      "items": [
+        { "title": "Talk to us", "text": "Tell us about your business and how your customers pay." },
+        { "title": "Get onboarded", "text": "We set up your merchant account and financial statement." },
+        { "title": "Receive your terminal", "text": "Your Tapay POS arrives ready to take cards and mobile money." },
+        { "title": "Get paid", "text": "Funds settle to your mobile money wallet or bank account, in batches or in real time." }
+      ]
+    },
+    {
+      "type": "cards",
+      "show": true,
+      "background": "white",
+      "align": "left",
+      "eyebrow": "Made for",
+      "title": "Businesses across Liberia",
+      "lead": "",
+      "items": [
+        { "icon": "store", "title": "Retail & shops", "text": "Supermarkets, pharmacies and corner shops taking cards and wallets at the counter.", "link": "", "id": "retail" },
+        { "icon": "support", "title": "Services & hospitality", "text": "Restaurants, bars, salons and service providers who want fewer cash payments.", "link": "", "id": "services" },
+        { "icon": "bulb", "title": "Bill-pay agents", "text": "Sell electricity and airtime alongside your regular business.", "link": "", "id": "agents" }
+      ]
+    },
+    {
+      "type": "details",
+      "show": true,
+      "background": "grey",
+      "align": "left",
+      "eyebrow": "",
+      "title": "",
+      "lead": "",
+      "items": [
+        {
+          "id": "weekly-marketing",
+          "eyebrow": "Weekly marketing",
+          "title": "Every Tapay payment is a ticket to win",
+          "tagline": "We take on the marketing. You run the business.",
+          "text": "We run marketing for our merchants every week. Each payment a customer makes with Tapay earns them an entry into a weekly raffle draw for a prize.",
+          "badges": [],
+          "points": ["One Tapay payment, one entry into the weekly draw", "A new prize and a new winner every week", "More reasons for customers to pay with Tapay at your business"],
+          "button_label": "Become a Tapay merchant",
+          "button_link": "/contact.html",
+          "icon": "ticket",
+          "colour": "teal",
+          "image": ""
+        }
+      ]
+    }
+  ]
+}

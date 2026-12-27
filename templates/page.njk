@@ -1,0 +1,10 @@
+{% extends "layout.njk" %}
+{% block main %}
+{% include "partials/hero.njk" %}
+{% for s in page.sections %}
+{% if s.show != false %}
+{% set idx = loop.index %}
+{% include "sections/" + s.type + ".njk" ignore missing %}
+{% endif %}
+{% endfor %}
+{% endblock %}

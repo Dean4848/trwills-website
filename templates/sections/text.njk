@@ -1,0 +1,12 @@
+{% import "macros.njk" as m %}
+<section class="section{% if s.background == 'grey' %} section-grey{% elif s.background == 'navy' %} section-navy{% endif %}"{% if s.anchor %} id="{{ s.anchor }}"{% endif %}{% if s.title %} aria-labelledby="s{{ idx }}-title"{% else %} aria-label="Text"{% endif %}>
+  <div class="container two-col">
+    <div>
+      {% if s.eyebrow %}<p class="eyebrow{% if s.background == 'navy' %} eyebrow-light{% endif %}">{{ s.eyebrow }}</p>{% endif %}
+      {% if s.title %}<h2 id="s{{ idx }}-title">{{ s.title }}</h2>{% endif %}
+    </div>
+    <div class="rich-lead">
+{{ s.body | md }}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,8 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx) %}
+{{ m.head(s, idx) }}
+<ol class="steps">
+  {% for it in s.items %}<li class="step"><h3>{{ it.title }}</h3>{% if it.text %}<p>{{ it.text | mdi }}</p>{% endif %}</li>
+  {% endfor %}
+</ol>
+{% endcall %}

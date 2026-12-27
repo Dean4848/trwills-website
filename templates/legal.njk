@@ -1,0 +1,27 @@
+{% extends "layout.njk" %}
+{% block main %}
+      <section class="page-hero page-hero-sm" aria-labelledby="page-title">
+        <div class="container">
+          {% if page.eyebrow %}<p class="eyebrow eyebrow-light">{{ page.eyebrow }}</p>{% endif %}
+          <h1 id="page-title">{{ page.title }}</h1>
+          {% if page.effective_date %}<p>Effective date: {{ page.effective_date }}</p>{% endif %}
+        </div>
+      </section>
+
+      <section class="section" aria-label="{{ page.title }}">
+        <div class="container legal-wrap">
+          {% if legal.toc.length %}
+          <nav class="legal-toc" aria-label="On this page">
+            <p class="legal-toc-title">On this page</p>
+            <ol>
+              {% for h in legal.toc %}<li><a href="#{{ h.id }}">{{ h.text }}</a></li>
+              {% endfor %}
+            </ol>
+          </nav>
+          {% endif %}
+          <article class="prose">
+{{ legal.html | safe }}
+          </article>
+        </div>
+      </section>
+{% endblock %}

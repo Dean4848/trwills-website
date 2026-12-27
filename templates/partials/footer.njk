@@ -1,0 +1,48 @@
+{% import "macros.njk" as m %}
+{% if site.cta.show != false %}
+<section class="cta-band" aria-labelledby="cta-title">
+  <div class="container cta-inner">
+    <div>
+      {% if site.cta.eyebrow %}<p class="eyebrow eyebrow-light">{{ site.cta.eyebrow }}</p>{% endif %}
+      <h2 id="cta-title">{{ site.cta.title }}</h2>
+      {% if site.cta.text %}<p>{{ site.cta.text | mdi }}</p>{% endif %}
+    </div>
+    <div class="cta-actions">
+      {% for b in site.cta.buttons %}{{ m.button(b.label, b.link, b.style) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="{{ site.logo_reverse }}" alt="{{ site.site_name }}" width="212" height="36" loading="lazy" />
+        <p>{{ site.footer.tagline | mdi }}</p>
+      </div>
+      <nav class="footer-cols" aria-label="Footer">
+        {% for col in site.footer.columns %}
+        <div>
+          <h3>{{ col.title }}</h3>
+          <ul>
+            {% for l in col.links %}<li><a href="{{ l.link }}">{{ l.label }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endfor %}
+        <div>
+          <h3>{{ site.footer.contact_title or "Get in touch" }}</h3>
+          <ul class="footer-contact">
+            {% if site.contact.email %}<li>{{ m.icon("mail") }}<a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>{% endif %}
+            {% if site.contact.address %}<li>{{ m.icon("pin") }}<span>{{ site.contact.address }}</span></li>{% endif %}
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {{ year }} {{ site.footer.copyright }}</p>
+      {% if site.footer.legal_note %}<p class="footer-reg">{% if site.footer.legal_note_placeholder %}<span class="ph-inline">placeholder</span> {% endif %}{{ site.footer.legal_note | mdi }}</p>{% endif %}
+    </div>
+  </div>
+</footer>

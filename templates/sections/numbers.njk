@@ -1,0 +1,8 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx) %}
+{{ m.head(s, idx) }}
+<div class="numbers">
+  {% for it in s.items %}<div class="number"><strong>{{ it.value }}</strong><span>{{ it.label }}</span></div>
+  {% endfor %}
+</div>
+{% endcall %}

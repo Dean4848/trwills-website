@@ -1,0 +1,40 @@
+{% import "macros.njk" as m %}
+{% set h = page.hero %}
+{% if h.style == "large" %}
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero-copy">
+            {% if h.eyebrow %}<p class="eyebrow eyebrow-light">{{ h.eyebrow }}</p>{% endif %}
+            <h1 id="hero-title">{{ h.title }}{% if h.highlight %}<br /><span>{{ h.highlight }}</span>{% endif %}</h1>
+            {% if h.text %}<p>{{ h.text | mdi }}</p>{% endif %}
+            {% if h.buttons and h.buttons.length %}
+            <div class="hero-actions">
+              {% for b in h.buttons %}{{ m.button(b.label, b.link, b.style) }}
+              {% endfor %}
+            </div>
+            {% endif %}
+          </div>
+          {% if h.image or h.show_illustration != false %}
+          <div class="hero-visual">
+            <div class="hero-visual-card">
+              {% if h.image %}<img class="hero-image" src="{{ h.image }}" alt="{{ h.image_alt or '' }}" />{% else %}{% include "partials/hero-art.njk" %}{% endif %}
+            </div>
+          </div>
+          {% endif %}
+        </div>
+      </section>
+{% elif h %}
+      <section class="page-hero" aria-labelledby="page-title">
+        <div class="container">
+          {% if h.eyebrow %}<p class="eyebrow eyebrow-light">{{ h.eyebrow }}</p>{% endif %}
+          <h1 id="page-title">{{ h.title }}{% if h.highlight %} <span class="hl">{{ h.highlight }}</span>{% endif %}</h1>
+          {% if h.text %}<p>{{ h.text | mdi }}</p>{% endif %}
+          {% if h.buttons and h.buttons.length %}
+          <div class="hero-actions">
+            {% for b in h.buttons %}{{ m.button(b.label, b.link, b.style) }}
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      </section>
+{% endif %}

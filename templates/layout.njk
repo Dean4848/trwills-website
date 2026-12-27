@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0A1E3A" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <title>{{ page.tab_title or page.title }}</title>
+    {% if page.description %}<meta name="description" content="{{ page.description }}" />{% endif %}
+    <meta property="og:site_name" content="{{ site.site_name }}" />
+    <meta property="og:title" content="{{ page.tab_title or page.title }}" />
+    {% if page.description %}<meta property="og:description" content="{{ page.description }}" />{% endif %}
+    {% if site.share_image %}<meta property="og:image" content="{{ site.share_image }}" />{% endif %}
+    {% if noindex %}<meta name="robots" content="noindex" />{% endif %}
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+{% include "partials/icons.njk" %}
+{% include "partials/header.njk" %}
+    <main id="main">
+{% block main %}{% endblock %}
+    </main>
+{% include "partials/footer.njk" %}
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx) %}
+{{ m.head(s, idx) }}
+<div class="split">
+  {% for p in s.panels %}
+  <article class="audience {% if p.colour == 'teal' %}audience-partner{% else %}audience-merchant{% endif %}">
+    {% if p.icon %}{{ m.icon(p.icon, "audience-art") }}{% endif %}
+    {% if p.eyebrow %}<p class="eyebrow eyebrow-light">{{ p.eyebrow }}</p>{% endif %}
+    <h3>{{ p.title }}</h3>
+    {% if p.text %}<p>{{ p.text | mdi }}</p>{% endif %}
+    {% if p.points and p.points.length %}<ul>{% for pt in p.points %}<li>{{ pt | mdi }}</li>{% endfor %}</ul>{% endif %}
+    {{ m.button(p.button_label, p.button_link, "white" if p.colour == "teal" else "teal") }}
+  </article>
+  {% endfor %}
+</div>
+{% endcall %}

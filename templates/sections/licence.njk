@@ -1,0 +1,13 @@
+{% import "macros.njk" as m %}
+{% call m.section(s, idx) %}
+<div class="licence">
+  {% if s.image %}<img class="licence-logo" src="{{ s.image }}" alt="{{ s.image_alt }}" width="140" height="140" loading="lazy" />{% endif %}
+  <div>
+    {% if s.eyebrow %}<p class="eyebrow">{{ s.eyebrow }}</p>{% endif %}
+    <h2 id="s{{ idx }}-title">{{ s.title }}</h2>
+    {% if s.badge %}<p><span class="status{% if s.badge_status == 'soon' %} soon{% endif %}">{{ s.badge }}</span></p>{% endif %}
+    {% if s.text %}<p class="lead">{{ s.text | mdi }}</p>{% endif %}
+    {% if s.note %}<p class="form-note">{{ s.note | mdi }}</p>{% endif %}
+  </div>
+</div>
+{% endcall %}

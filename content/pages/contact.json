@@ -1,0 +1,40 @@
+{
+  "title": "Contact | TRWILLS Technology",
+  "description": "Contact TRWILLS Technology about Tapay Liberia: merchant sign-up, partnerships, schools and bill payments.",
+  "hero": {
+    "style": "page",
+    "eyebrow": "Contact",
+    "title": "We're here to help you choose",
+    "highlight": "",
+    "text": "Tell us a little about your business or organisation and we'll get back to you.",
+    "buttons": [],
+    "show_illustration": false,
+    "image": ""
+  },
+  "sections": [
+    {
+      "type": "contact",
+      "show": true,
+      "background": "white",
+      "form_title": "Send us a message",
+      "topic_label": "I'm interested in",
+      "topics": [
+        "Becoming a Tapay merchant",
+        "Mobile money collections",
+        "Bill or school-fee payments",
+        "Tapay cards",
+        "Partnership (bank, operator, biller)",
+        "Something else"
+      ],
+      "consent": "I agree that TRWILLS Technology may use these details to reply to my enquiry, as set out in the [privacy notice](/privacy.html).",
+      "button_label": "Send message",
+      "note": "Fields marked * are required. Sending opens your email app with the message ready to send.",
+      "items": [
+        { "icon": "mail", "title": "Email", "kind": "email", "text": "", "placeholder": true },
+        { "icon": "support", "title": "Phone", "kind": "phone", "text": "", "placeholder": true },
+        { "icon": "pin", "title": "Office", "kind": "address", "text": "", "placeholder": false },
+        { "icon": "shield", "title": "Legal", "kind": "text", "text": "[Privacy notice](/privacy.html) · [Terms of use](/terms.html) · [Cookie policy](/cookies.html)", "placeholder": false, "id": "legal" }
+      ]
+    }
+  ]
+}

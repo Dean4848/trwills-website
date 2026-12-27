@@ -36,7 +36,7 @@ Anything still to fill in shows on the page with a yellow **PLACEHOLDER** tag or
 - Home → "By numbers" figures are set (400 merchants, 500 POS, 120,000 cards linked to wallets, 2 counties); keep them up to date.
 - Merchants → pricing was removed for now; add it back when ready. Check whether the weekly raffle needs a permit or published rules in Liberia.
 - Partners → keep written permission on file for the MTN Liberia, Orange Liberia and Central Bank of Liberia logos; update the licence block once the CBL licence is granted.
-- About → company story and leadership team.
+- About → company story and leadership sections were removed; add them when ready.
 - Legal pages (`privacy.html`, `terms.html`, `cookies.html`) → drafts: fill in the effective date, legal name, registration number, retention periods and hosting regions, and have a Liberian lawyer review them. If you add analytics or any cookie, update the cookie policy first.
 - Footer → company registration and licence details.
 - Confirm that naming LEC, MTN Mobile Money, Orange Money and Newland NB55 on a public site is agreed with each company.

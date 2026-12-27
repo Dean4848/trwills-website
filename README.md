@@ -35,7 +35,7 @@ Anything still to fill in shows on the page with a yellow **PLACEHOLDER** tag or
 - `vite.config.js` → `SITE.email`, `SITE.phone`, `SITE.address`. The email is currently `contact@example.com`.
 - Home → "By numbers" figures (merchants, terminals, cards, counties) and the Insights teasers.
 - Merchants → Pricing.
-- Partners → partner logos (only with written permission) and Licensing & compliance.
+- Partners → keep written permission on file for the MTN Liberia, Orange Liberia and Central Bank of Liberia logos; update the licence block once the CBL licence is granted.
 - About → company story and leadership team.
 - Footer → privacy notice, terms, cookie policy, company registration and licence details.
 - Confirm that naming LEC, MTN Mobile Money, Orange Money and Newland NB55 on a public site is agreed with each company.

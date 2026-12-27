@@ -13,7 +13,7 @@ export const SITE = {
   year: String(new Date().getFullYear()),
 };
 
-const pages = ['index', 'solutions', 'merchants', 'partners', 'about', 'contact', '404'];
+const pages = ['index', 'solutions', 'merchants', 'partners', 'about', 'contact', 'privacy', 'terms', 'cookies', '404'];
 
 /** Tiny build-time templating: <!-- @include name --> and {{key}}, plus active nav state. */
 function htmlPartials() {

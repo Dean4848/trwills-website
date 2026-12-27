@@ -18,7 +18,7 @@ Node 18 or newer is needed.
 
 | Path | What it is |
 | --- | --- |
-| `index.html`, `solutions.html`, `merchants.html`, `partners.html`, `about.html`, `contact.html`, `404.html` | Pages |
+| `index.html`, `solutions.html`, `merchants.html`, `partners.html`, `about.html`, `contact.html`, `privacy.html`, `terms.html`, `cookies.html`, `404.html` | Pages |
 | `partials/` | Shared header, footer, icons and hero illustration, inserted at build time with `<!-- @include name -->` |
 | `src/styles.css` | All styles. Brand colours are at the top as CSS variables |
 | `src/main.js` | Mobile menu, header shadow, contact form |
@@ -37,7 +37,8 @@ Anything still to fill in shows on the page with a yellow **PLACEHOLDER** tag or
 - Merchants → Pricing.
 - Partners → keep written permission on file for the MTN Liberia, Orange Liberia and Central Bank of Liberia logos; update the licence block once the CBL licence is granted.
 - About → company story and leadership team.
-- Footer → privacy notice, terms, cookie policy, company registration and licence details.
+- Legal pages (`privacy.html`, `terms.html`, `cookies.html`) → drafts: fill in the effective date, legal name, registration number, retention periods and hosting regions, and have a Liberian lawyer review them. If you add analytics or any cookie, update the cookie policy first.
+- Footer → company registration and licence details.
 - Confirm that naming LEC, MTN Mobile Money, Orange Money and Newland NB55 on a public site is agreed with each company.
 
 ## Contact form

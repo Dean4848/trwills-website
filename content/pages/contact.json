@@ -30,10 +30,35 @@
       "button_label": "Send message",
       "note": "Fields marked * are required. Sending opens your email app with the message ready to send.",
       "items": [
-        { "icon": "mail", "title": "Email", "kind": "email", "text": "", "placeholder": true },
-        { "icon": "support", "title": "Phone", "kind": "phone", "text": "", "placeholder": true },
-        { "icon": "pin", "title": "Office", "kind": "address", "text": "", "placeholder": false },
-        { "icon": "shield", "title": "Legal", "kind": "text", "text": "[Privacy notice](/privacy.html) · [Terms of use](/terms.html) · [Cookie policy](/cookies.html)", "placeholder": false, "id": "legal" }
+        {
+          "icon": "mail",
+          "title": "Email",
+          "kind": "email",
+          "text": "",
+          "placeholder": true
+        },
+        {
+          "icon": "support",
+          "title": "Phone",
+          "kind": "phone",
+          "text": "",
+          "placeholder": true
+        },
+        {
+          "icon": "pin",
+          "title": "Office",
+          "kind": "address",
+          "text": "",
+          "placeholder": false
+        },
+        {
+          "icon": "shield",
+          "title": "Legal",
+          "kind": "text",
+          "text": "[Privacy notice](/privacy.html) · [Terms of use](/terms.html) · [Cookie policy](/cookies.html)",
+          "placeholder": false,
+          "id": "legal"
+        }
       ]
     }
   ]

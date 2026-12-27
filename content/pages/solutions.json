@@ -28,7 +28,12 @@
           "tagline": "",
           "text": "An Android POS where customers tap their card, the payment is confirmed and the terminal prints the receipt.",
           "badges": [],
-          "points": ["Contactless NFC card payments", "Checkout with several sale values, summed and itemised on the receipt", "Built-in receipt printing", "Cards, mobile money and bill payments on the same terminal"],
+          "points": [
+            "Contactless NFC card payments",
+            "Checkout with several sale values, summed and itemised on the receipt",
+            "Built-in receipt printing",
+            "Cards, mobile money and bill payments on the same terminal"
+          ],
           "button_label": "Ask about terminals",
           "button_link": "/contact.html",
           "icon": "pos",
@@ -42,7 +47,12 @@
           "tagline": "",
           "text": "Tapay terminals accept Tapay cards, partner bank cards and fintech cards, so customers can pay with the card they already have.",
           "badges": [],
-          "points": ["Tapay cards, partner bank cards and fintech cards accepted on every Tapay terminal", "Contactless NFC payments", "Tapay card services, including blocking a lost or stolen card", "Banks and fintechs can bring their card programmes to our POS network"],
+          "points": [
+            "Tapay cards, partner bank cards and fintech cards accepted on every Tapay terminal",
+            "Contactless NFC payments",
+            "Tapay card services, including blocking a lost or stolen card",
+            "Banks and fintechs can bring their card programmes to our POS network"
+          ],
           "button_label": "Card programmes for partners",
           "button_link": "/partners.html",
           "icon": "card",
@@ -56,10 +66,20 @@
           "tagline": "",
           "text": "Collect Payment lets the merchant request money from a customer's mobile money wallet at the terminal. The customer approves on their phone and the terminal confirms.",
           "badges": [
-            { "text": "MTN Mobile Money", "status": "live" },
-            { "text": "Orange Money: coming soon", "status": "soon" }
+            {
+              "text": "MTN Mobile Money",
+              "status": "live"
+            },
+            {
+              "text": "Orange Money: coming soon",
+              "status": "soon"
+            }
           ],
-          "points": ["Payment request sent straight from the POS", "Funds settle to the merchant in batches, minus commission", "Every collection recorded in the merchant financial statement"],
+          "points": [
+            "Payment request sent straight from the POS",
+            "Funds settle to the merchant in batches, minus commission",
+            "Every collection recorded in the merchant financial statement"
+          ],
           "button_label": "Start collecting",
           "button_link": "/contact.html",
           "icon": "phone",
@@ -73,7 +93,11 @@
           "tagline": "",
           "text": "Turn any Tapay terminal into a bill-payment point, and let schools take fees without cash handling.",
           "badges": [],
-          "points": ["LEC electricity payments", "Airtime top-ups", "School-fee payments by QR code"],
+          "points": [
+            "LEC electricity payments",
+            "Airtime top-ups",
+            "School-fee payments by QR code"
+          ],
           "button_label": "Talk to us about bills",
           "button_link": "/contact.html",
           "icon": "qr",
@@ -87,7 +111,11 @@
           "tagline": "",
           "text": "Merchants get every sale and financial record on the POS, so tracking business performance is easy.",
           "badges": [],
-          "points": ["Transactions across cards, mobile money and bills", "Settlement history with commission shown", "Accounting: compare payments across sales periods for effective bookkeeping"],
+          "points": [
+            "Transactions across cards, mobile money and bills",
+            "Settlement history with commission shown",
+            "Accounting: compare payments across sales periods for effective bookkeeping"
+          ],
           "button_label": "For merchants",
           "button_link": "/merchants.html",
           "icon": "dash",

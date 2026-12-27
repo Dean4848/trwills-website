@@ -8,7 +8,11 @@
     "highlight": "",
     "text": "We work with banks, mobile money operators, billers and institutions to bring card, wallet and bill payments to more people and businesses in Liberia.",
     "buttons": [
-      { "label": "Become a partner", "link": "/contact.html", "style": "teal" }
+      {
+        "label": "Become a partner",
+        "link": "/contact.html",
+        "style": "teal"
+      }
     ],
     "show_illustration": false,
     "image": ""
@@ -23,12 +27,48 @@
       "title": "Ways to work together",
       "lead": "",
       "items": [
-        { "icon": "bank", "title": "Banks & financial institutions", "text": "Offer cash-in and cash-out, and accept payments from your bank on our POS network. You build the infrastructure; we distribute it to your customers.", "link": "", "id": "" },
-        { "icon": "phone", "title": "Mobile money operators", "text": "Let your customers pay at any Tapay merchant with their wallet. One POS, many possibilities. We handle the marketing and help reduce your churn.", "link": "", "id": "" },
-        { "icon": "bulb", "title": "Billers & utilities", "text": "Let customers pay bills and buy airtime at Tapay merchants across the country.", "link": "", "id": "" },
-        { "icon": "school", "title": "Schools & institutions", "text": "We onboard you to our collection platform. Every student and customer gets a payment ID they can use to pay their balance at any Tapay POS, updated in real time.", "link": "", "id": "" },
-        { "icon": "store", "title": "Distributors & resellers", "text": "Want to become a merchant or agent? We are coming to your business soon to sign you up for more possibilities.", "link": "", "id": "" },
-        { "icon": "link", "title": "Your organisation here", "text": "Tell us how you would like to work with Tapay and we will set up a conversation.", "link": "/contact.html", "id": "" }
+        {
+          "icon": "bank",
+          "title": "Banks & financial institutions",
+          "text": "Offer cash-in and cash-out, and accept payments from your bank on our POS network. You build the infrastructure; we distribute it to your customers.",
+          "link": "",
+          "id": ""
+        },
+        {
+          "icon": "phone",
+          "title": "Mobile money operators",
+          "text": "Let your customers pay at any Tapay merchant with their wallet. One POS, many possibilities. We handle the marketing and help reduce your churn.",
+          "link": "",
+          "id": ""
+        },
+        {
+          "icon": "bulb",
+          "title": "Billers & utilities",
+          "text": "Let customers pay bills and buy airtime at Tapay merchants across the country.",
+          "link": "",
+          "id": ""
+        },
+        {
+          "icon": "school",
+          "title": "Schools & institutions",
+          "text": "We onboard you to our collection platform. Every student and customer gets a payment ID they can use to pay their balance at any Tapay POS, updated in real time.",
+          "link": "",
+          "id": ""
+        },
+        {
+          "icon": "store",
+          "title": "Distributors & resellers",
+          "text": "Want to become a merchant or agent? We are coming to your business soon to sign you up for more possibilities.",
+          "link": "",
+          "id": ""
+        },
+        {
+          "icon": "link",
+          "title": "Your organisation here",
+          "text": "Tell us how you would like to work with Tapay and we will set up a conversation.",
+          "link": "/contact.html",
+          "id": ""
+        }
       ]
     },
     {
@@ -40,8 +80,14 @@
       "title": "Working with Liberia's mobile networks",
       "lead": "Mobile money collections on Tapay run through our mobile network partners.",
       "items": [
-        { "image": "/assets/partners/mtn-liberia.svg", "name": "Lonestar Cell MTN Liberia" },
-        { "image": "/assets/partners/orange-liberia.svg", "name": "Orange Liberia" }
+        {
+          "image": "/assets/partners/mtn-liberia.svg",
+          "name": "Lonestar Cell MTN Liberia"
+        },
+        {
+          "image": "/assets/partners/orange-liberia.svg",
+          "name": "Orange Liberia"
+        }
       ]
     },
     {
@@ -53,9 +99,27 @@
       "title": "Everything on one terminal",
       "lead": "Payments, sales records and bookkeeping, built into the Tapay POS.",
       "items": [
-        { "icon": "pos", "title": "POS device", "text": "An Android POS terminal that supports card, mobile money and bill payments.", "link": "", "id": "" },
-        { "icon": "dash", "title": "Merchant financial statement", "text": "Merchants get every sale and financial record on the POS, so tracking business performance is easy.", "link": "", "id": "" },
-        { "icon": "receipt", "title": "Accounting", "text": "Merchants can compare payments across different sales periods for effective bookkeeping.", "link": "", "id": "" }
+        {
+          "icon": "pos",
+          "title": "POS device",
+          "text": "An Android POS terminal that supports card, mobile money and bill payments.",
+          "link": "",
+          "id": ""
+        },
+        {
+          "icon": "dash",
+          "title": "Merchant financial statement",
+          "text": "Merchants get every sale and financial record on the POS, so tracking business performance is easy.",
+          "link": "",
+          "id": ""
+        },
+        {
+          "icon": "receipt",
+          "title": "Accounting",
+          "text": "Merchants can compare payments across different sales periods for effective bookkeeping.",
+          "link": "",
+          "id": ""
+        }
       ]
     },
     {

@@ -30,9 +30,21 @@
       "lead": "",
       "columns": "3",
       "items": [
-        { "icon": "shield", "title": "Secure by design", "text": "Card blocking, controlled access and careful handling of every payment." },
-        { "icon": "pin", "title": "Built for Liberia", "text": "Products shaped around how people here pay: cards, wallets, bills and school fees." },
-        { "icon": "chart", "title": "Clear and fair", "text": "Merchants see every sale, settlement and commission, with nothing hidden." }
+        {
+          "icon": "shield",
+          "title": "Secure by design",
+          "text": "Card blocking, controlled access and careful handling of every payment."
+        },
+        {
+          "icon": "pin",
+          "title": "Built for Liberia",
+          "text": "Products shaped around how people here pay: cards, wallets, bills and school fees."
+        },
+        {
+          "icon": "chart",
+          "title": "Clear and fair",
+          "text": "Merchants see every sale, settlement and commission, with nothing hidden."
+        }
       ]
     }
   ]

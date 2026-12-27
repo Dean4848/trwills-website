@@ -10,12 +10,27 @@
   },
   "nav": {
     "links": [
-      { "label": "Solutions", "link": "/solutions.html" },
-      { "label": "For merchants", "link": "/merchants.html" },
-      { "label": "Partners & banks", "link": "/partners.html" },
-      { "label": "About", "link": "/about.html" }
+      {
+        "label": "Solutions",
+        "link": "/solutions.html"
+      },
+      {
+        "label": "For merchants",
+        "link": "/merchants.html"
+      },
+      {
+        "label": "Partners & banks",
+        "link": "/partners.html"
+      },
+      {
+        "label": "About",
+        "link": "/about.html"
+      }
     ],
-    "button": { "label": "Contact us", "link": "/contact.html" }
+    "button": {
+      "label": "Contact us",
+      "link": "/contact.html"
+    }
   },
   "cta": {
     "show": true,
@@ -23,8 +38,16 @@
     "title": "Ready to accept every payment in Liberia?",
     "text": "Tell us about your business, school, bank or network. We will show you how Tapay fits.",
     "buttons": [
-      { "label": "Contact us", "link": "/contact.html", "style": "teal" },
-      { "label": "See all solutions", "link": "/solutions.html", "style": "outline" }
+      {
+        "label": "Contact us",
+        "link": "/contact.html",
+        "style": "teal"
+      },
+      {
+        "label": "See all solutions",
+        "link": "/solutions.html",
+        "style": "outline"
+      }
     ]
   },
   "footer": {
@@ -33,28 +56,64 @@
       {
         "title": "Solutions",
         "links": [
-          { "label": "POS acceptance", "link": "/solutions.html#pos" },
-          { "label": "Cards & card services", "link": "/solutions.html#cards" },
-          { "label": "Mobile money collections", "link": "/solutions.html#mobile-money" },
-          { "label": "Bills & school fees", "link": "/solutions.html#bills" },
-          { "label": "Financial statement", "link": "/solutions.html#financial-statement" }
+          {
+            "label": "POS acceptance",
+            "link": "/solutions.html#pos"
+          },
+          {
+            "label": "Cards & card services",
+            "link": "/solutions.html#cards"
+          },
+          {
+            "label": "Mobile money collections",
+            "link": "/solutions.html#mobile-money"
+          },
+          {
+            "label": "Bills & school fees",
+            "link": "/solutions.html#bills"
+          },
+          {
+            "label": "Financial statement",
+            "link": "/solutions.html#financial-statement"
+          }
         ]
       },
       {
         "title": "Company",
         "links": [
-          { "label": "About us", "link": "/about.html" },
-          { "label": "For merchants", "link": "/merchants.html" },
-          { "label": "Partners & banks", "link": "/partners.html" },
-          { "label": "Contact", "link": "/contact.html" }
+          {
+            "label": "About us",
+            "link": "/about.html"
+          },
+          {
+            "label": "For merchants",
+            "link": "/merchants.html"
+          },
+          {
+            "label": "Partners & banks",
+            "link": "/partners.html"
+          },
+          {
+            "label": "Contact",
+            "link": "/contact.html"
+          }
         ]
       },
       {
         "title": "Policies",
         "links": [
-          { "label": "Privacy notice", "link": "/privacy.html" },
-          { "label": "Terms of use", "link": "/terms.html" },
-          { "label": "Cookie policy", "link": "/cookies.html" }
+          {
+            "label": "Privacy notice",
+            "link": "/privacy.html"
+          },
+          {
+            "label": "Terms of use",
+            "link": "/terms.html"
+          },
+          {
+            "label": "Cookie policy",
+            "link": "/cookies.html"
+          }
         ]
       }
     ],

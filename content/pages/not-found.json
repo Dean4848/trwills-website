@@ -8,8 +8,16 @@
     "highlight": "",
     "text": "The link may be old or mistyped.",
     "buttons": [
-      { "label": "Go to the home page", "link": "/", "style": "teal" },
-      { "label": "Contact us", "link": "/contact.html", "style": "outline" }
+      {
+        "label": "Go to the home page",
+        "link": "/",
+        "style": "teal"
+      },
+      {
+        "label": "Contact us",
+        "link": "/contact.html",
+        "style": "outline"
+      }
     ],
     "show_illustration": false,
     "image": ""

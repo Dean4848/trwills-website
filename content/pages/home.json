@@ -8,8 +8,16 @@
     "highlight": "One platform for Liberia.",
     "text": "Accept Tapay, bank and fintech cards on smart POS terminals, collect mobile money, take bill and school-fee payments, and see it all in one merchant financial statement.",
     "buttons": [
-      { "label": "Get started", "link": "/contact.html", "style": "teal" },
-      { "label": "Explore solutions", "link": "/solutions.html", "style": "outline" }
+      {
+        "label": "Get started",
+        "link": "/contact.html",
+        "style": "teal"
+      },
+      {
+        "label": "Explore solutions",
+        "link": "/solutions.html",
+        "style": "outline"
+      }
     ],
     "show_illustration": true,
     "image": ""
@@ -25,10 +33,26 @@
       "lead": "",
       "columns": "4",
       "items": [
-        { "icon": "pos", "title": "Smart POS terminal", "text": "An Android POS app on Newland NB55 terminals takes contactless Tapay card payments and prints the receipt." },
-        { "icon": "phone", "title": "Mobile money", "text": "Request payment from a customer's mobile money wallet right from the terminal. MTN MoMo first, Orange Money next." },
-        { "icon": "bolt", "title": "Batch settlement", "text": "Collected funds settle to the merchant in batches, with commission shown clearly on every settlement." },
-        { "icon": "chart", "title": "Live reporting", "text": "Every sale and financial record is on the POS, in the merchant financial statement." }
+        {
+          "icon": "pos",
+          "title": "Smart POS terminal",
+          "text": "An Android POS app on Newland NB55 terminals takes contactless Tapay card payments and prints the receipt."
+        },
+        {
+          "icon": "phone",
+          "title": "Mobile money",
+          "text": "Request payment from a customer's mobile money wallet right from the terminal. MTN MoMo first, Orange Money next."
+        },
+        {
+          "icon": "bolt",
+          "title": "Batch settlement",
+          "text": "Collected funds settle to the merchant in batches, with commission shown clearly on every settlement."
+        },
+        {
+          "icon": "chart",
+          "title": "Live reporting",
+          "text": "Every sale and financial record is on the POS, in the merchant financial statement."
+        }
       ]
     },
     {
@@ -40,12 +64,48 @@
       "title": "Accept payments the way Liberia pays",
       "lead": "Cards, wallets and bills, handled by one connected system, with sales records and accounting built into the POS.",
       "items": [
-        { "icon": "nfc", "title": "In-store card acceptance", "text": "Tap-to-pay with Tapay NFC cards on smart POS terminals, with itemised printed receipts.", "link": "/solutions.html#pos", "id": "" },
-        { "icon": "phone", "title": "Mobile money collections", "text": "Collect Payment sends a request to the customer's wallet and confirms it on screen.", "link": "/solutions.html#mobile-money", "id": "" },
-        { "icon": "receipt", "title": "Bills & school fees", "text": "Electricity and airtime top-ups, plus school-fee payments by QR code.", "link": "/solutions.html#bills", "id": "" },
-        { "icon": "card", "title": "Cards & card services", "text": "Accept Tapay, partner bank and fintech cards, with instant blocking for lost Tapay cards.", "link": "/solutions.html#cards", "id": "" },
-        { "icon": "dash", "title": "Merchant financial statement", "text": "Sales and financial records on the POS, with accounting across sales periods.", "link": "/solutions.html#financial-statement", "id": "" },
-        { "icon": "bank", "title": "Platform for partners", "text": "Cash-in, cash-out and wallet payments for banks, networks and schools across our POS network.", "link": "/partners.html", "id": "" }
+        {
+          "icon": "nfc",
+          "title": "In-store card acceptance",
+          "text": "Tap-to-pay with Tapay NFC cards on smart POS terminals, with itemised printed receipts.",
+          "link": "/solutions.html#pos",
+          "id": ""
+        },
+        {
+          "icon": "phone",
+          "title": "Mobile money collections",
+          "text": "Collect Payment sends a request to the customer's wallet and confirms it on screen.",
+          "link": "/solutions.html#mobile-money",
+          "id": ""
+        },
+        {
+          "icon": "receipt",
+          "title": "Bills & school fees",
+          "text": "Electricity and airtime top-ups, plus school-fee payments by QR code.",
+          "link": "/solutions.html#bills",
+          "id": ""
+        },
+        {
+          "icon": "card",
+          "title": "Cards & card services",
+          "text": "Accept Tapay, partner bank and fintech cards, with instant blocking for lost Tapay cards.",
+          "link": "/solutions.html#cards",
+          "id": ""
+        },
+        {
+          "icon": "dash",
+          "title": "Merchant financial statement",
+          "text": "Sales and financial records on the POS, with accounting across sales periods.",
+          "link": "/solutions.html#financial-statement",
+          "id": ""
+        },
+        {
+          "icon": "bank",
+          "title": "Platform for partners",
+          "text": "Cash-in, cash-out and wallet payments for banks, networks and schools across our POS network.",
+          "link": "/partners.html",
+          "id": ""
+        }
       ]
     },
     {
@@ -62,7 +122,11 @@
           "icon": "store",
           "eyebrow": "For businesses",
           "title": "Take more payments, wait less for your money",
-          "points": ["Cards and mobile money on one terminal", "Receipts that itemise every sale value", "Clear settlements, commission shown"],
+          "points": [
+            "Cards and mobile money on one terminal",
+            "Receipts that itemise every sale value",
+            "Clear settlements, commission shown"
+          ],
           "button_label": "For merchants",
           "button_link": "/merchants.html"
         },
@@ -71,7 +135,11 @@
           "icon": "bank",
           "eyebrow": "For partners & banks",
           "title": "Bring digital payments to more of Liberia",
-          "points": ["Card programmes with built-in card services", "Mobile money and biller integrations", "Cash-in and cash-out on our POS network"],
+          "points": [
+            "Card programmes with built-in card services",
+            "Mobile money and biller integrations",
+            "Cash-in and cash-out on our POS network"
+          ],
           "button_label": "For partners",
           "button_link": "/partners.html"
         }
@@ -86,10 +154,30 @@
       "title": "One platform, many ways to get paid",
       "lead": "",
       "items": [
-        { "icon": "store", "title": "Retail & shops", "text": "Card and wallet payments at the counter.", "link": "/merchants.html#retail" },
-        { "icon": "school", "title": "Schools", "text": "School fees paid by QR, recorded automatically.", "link": "/solutions.html#bills" },
-        { "icon": "bulb", "title": "Bill-pay agents", "text": "Electricity and airtime sold over the counter.", "link": "/solutions.html#bills" },
-        { "icon": "support", "title": "Services & hospitality", "text": "Restaurants, salons and service providers.", "link": "/merchants.html#services" }
+        {
+          "icon": "store",
+          "title": "Retail & shops",
+          "text": "Card and wallet payments at the counter.",
+          "link": "/merchants.html#retail"
+        },
+        {
+          "icon": "school",
+          "title": "Schools",
+          "text": "School fees paid by QR, recorded automatically.",
+          "link": "/solutions.html#bills"
+        },
+        {
+          "icon": "bulb",
+          "title": "Bill-pay agents",
+          "text": "Electricity and airtime sold over the counter.",
+          "link": "/solutions.html#bills"
+        },
+        {
+          "icon": "support",
+          "title": "Services & hospitality",
+          "text": "Restaurants, salons and service providers.",
+          "link": "/merchants.html#services"
+        }
       ]
     },
     {
@@ -101,10 +189,22 @@
       "title": "Tapay Liberia today",
       "lead": "A growing payments network across Liberia.",
       "items": [
-        { "value": "400", "label": "Merchants live" },
-        { "value": "500", "label": "POS terminals deployed" },
-        { "value": "120,000", "label": "Cards linked to wallets" },
-        { "value": "2", "label": "Counties served" }
+        {
+          "value": "400",
+          "label": "Merchants live"
+        },
+        {
+          "value": "500",
+          "label": "POS terminals deployed"
+        },
+        {
+          "value": "120,000",
+          "label": "Cards linked to wallets"
+        },
+        {
+          "value": "2",
+          "label": "Counties served"
+        }
       ]
     },
     {
@@ -116,11 +216,26 @@
       "title": "Designed for how payments work here",
       "lead": "",
       "items": [
-        { "icon": "nfc", "text": "Contactless NFC cards" },
-        { "icon": "phone", "text": "Mobile money built in" },
-        { "icon": "receipt", "text": "Itemised printed receipts" },
-        { "icon": "shield", "text": "Card blocking & role-based access" },
-        { "icon": "dash", "text": "Financial statements on the POS" }
+        {
+          "icon": "nfc",
+          "text": "Contactless NFC cards"
+        },
+        {
+          "icon": "phone",
+          "text": "Mobile money built in"
+        },
+        {
+          "icon": "receipt",
+          "text": "Itemised printed receipts"
+        },
+        {
+          "icon": "shield",
+          "text": "Card blocking & role-based access"
+        },
+        {
+          "icon": "dash",
+          "text": "Financial statements on the POS"
+        }
       ]
     }
   ]

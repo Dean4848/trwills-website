@@ -1,0 +1,51 @@
+# TRWILLS Technology website
+
+Corporate website for TRWILLS Technology and its payments platform, Tapay Liberia.
+It is a static site built with [Vite](https://vite.dev): plain HTML, CSS and a little JavaScript, with no framework and no runtime dependencies.
+
+## Run it locally
+
+```bash
+npm install
+npm run dev        # dev server at http://localhost:5173
+npm run build      # production build into dist/
+npm run preview    # serve dist/ locally
+```
+
+Node 18 or newer is needed.
+
+## Structure
+
+| Path | What it is |
+| --- | --- |
+| `index.html`, `solutions.html`, `merchants.html`, `partners.html`, `about.html`, `contact.html`, `404.html` | Pages |
+| `partials/` | Shared header, footer, icons and hero illustration, inserted at build time with `<!-- @include name -->` |
+| `src/styles.css` | All styles. Brand colours are at the top as CSS variables |
+| `src/main.js` | Mobile menu, header shadow, contact form |
+| `public/assets/` | Logo (original `.webp`, full `.png`, web `640` sizes, white reverse for dark backgrounds), favicon, app icon |
+| `vite.config.js` | Page list, the include plugin, and the `SITE` values (email, phone, address) |
+
+Brand palette (from the logo): navy `#0A1E3A`, teal `#00B5A6`, dark teal `#006B63`, white.
+On white backgrounds, text uses dark teal, because bright teal text is too low-contrast to read.
+
+## Before launch: placeholders to fill in
+
+Anything still to fill in shows on the page with a yellow **PLACEHOLDER** tag or a dashed outline. Search the code for `placeholder` / `PLACEHOLDER` to find them.
+
+- `vite.config.js` → `SITE.email`, `SITE.phone`, `SITE.address`. The email is currently `contact@example.com`.
+- Home → "By numbers" figures (merchants, terminals, cards, counties) and the Insights teasers.
+- Merchants → Pricing.
+- Partners → partner logos (only with written permission) and Licensing & compliance.
+- About → company story and leadership team.
+- Footer → privacy notice, terms, cookie policy, company registration and licence details.
+- Confirm that naming LEC, MTN Mobile Money, Orange Money and Newland NB55 on a public site is agreed with each company.
+
+## Contact form
+
+There is no backend. Submitting the form opens the visitor's email app with the message filled in, addressed to `SITE.email`.
+For a real inbox flow, point the form at a form service (Formspree, Basin, Netlify Forms) or a Supabase Edge Function.
+
+## Hosting
+
+`dist/` is plain static files and can go on any static host (Vercel, Netlify, GitHub Pages, Cloudflare Pages, IONOS web hosting).
+Nothing has been deployed, and DNS for trwills.com has not been changed.

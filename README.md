@@ -33,7 +33,7 @@ On white backgrounds, text uses dark teal, because bright teal text is too low-c
 Anything still to fill in shows on the page with a yellow **PLACEHOLDER** tag or a dashed outline. Search the code for `placeholder` / `PLACEHOLDER` to find them.
 
 - `vite.config.js` → `SITE.email`, `SITE.phone`, `SITE.address`. The email is currently `contact@example.com`.
-- Home → "By numbers" figures are set (400 merchants, 500 POS, 1,200,000 cards linked to wallets, 2 counties); keep them up to date.
+- Home → "By numbers" figures are set (400 merchants, 500 POS, 120,000 cards linked to wallets, 2 counties); keep them up to date.
 - Merchants → Pricing.
 - Partners → keep written permission on file for the MTN Liberia, Orange Liberia and Central Bank of Liberia logos; update the licence block once the CBL licence is granted.
 - About → company story and leadership team.

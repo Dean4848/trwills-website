@@ -37,7 +37,7 @@ Anything still to fill in shows on the page with a yellow **PLACEHOLDER** tag or
 - Merchants → pricing was removed for now; add it back when ready. Check whether the weekly raffle needs a permit or published rules in Liberia.
 - Partners → keep written permission on file for the MTN Liberia, Orange Liberia and Central Bank of Liberia logos; update the licence block once the CBL licence is granted.
 - About → company story and leadership sections were removed; add them when ready.
-- Legal pages (`privacy.html`, `terms.html`, `cookies.html`) → effective date 01 January 2027. Terms of use still need the legal name and registration number. Have a Liberian lawyer review them. If you add analytics or any cookie, update the cookie policy first.
+- Legal pages (`privacy.html`, `terms.html`, `cookies.html`) → effective date 01 January 2027. Have a Liberian lawyer review them. If you add analytics or any cookie, update the cookie policy first.
 - Footer → company registration and licence details.
 - Confirm that naming LEC, MTN Mobile Money, Orange Money and Newland NB55 on a public site is agreed with each company.
 

@@ -9,7 +9,7 @@ const root = fileURLToPath(new URL('.', import.meta.url));
 export const SITE = {
   email: 'contact@example.com', // PLACEHOLDER: replace with the real company inbox
   phone: '+231 (0) 000 000 000', // PLACEHOLDER
-  address: 'Monrovia, Liberia', // PLACEHOLDER: full street address
+  address: 'GSA Road Junction, Monrovia, Liberia',
   year: String(new Date().getFullYear()),
 };
 
